@@ -4,7 +4,7 @@
 
 شريط مهام بديل لويندوز 11، عربي ومن اليمين لليسار. معه قائمة ابدأ وAlt+Tab وإعدادات سريعة بنفس الشكل.
 
-**[تنزيل](https://github.com/Abdullah-auluzaraui/marsa/releases/latest/download/Marsa-Setup.exe)** · [وش الجديد](CHANGELOG.md) · [English](#english)
+**[تنزيل](https://github.com/YeahMah/marsa/releases/latest/download/Marsa-Setup.exe)** · [وش الجديد](CHANGELOG.md) · [English](#english)
 
 <img src="docs/images/marsa.jpg" width="100%" alt="الشريط وفوقه قائمة ابدأ واللوحة الرئيسية والإعدادات السريعة">
 
@@ -24,9 +24,9 @@
 
 ## التثبيت
 
-نزّل [Marsa-Setup.exe](https://github.com/Abdullah-auluzaraui/marsa/releases/latest/download/Marsa-Setup.exe) وشغّله. الملف غير موقّع، فإذا اعترض ويندوز اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال».
+نزّل [Marsa-Setup.exe](https://github.com/YeahMah/marsa/releases/latest/download/Marsa-Setup.exe) وشغّله. الملف غير موقّع، فإذا اعترض ويندوز اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال».
 
-جُرّب على ويندوز 11 بإصدار 26300 فقط. إذا خرب معك شيء افتح [issue](https://github.com/Abdullah-auluzaraui/marsa/issues).
+جُرّب على ويندوز 11 بإصدار 26300 فقط. إذا خرب معك شيء افتح [issue](https://github.com/YeahMah/marsa/issues).
 
 ### رجّع شريط ويندوز
 
@@ -62,7 +62,7 @@ cargo build --release
 
 ## المصادر والترخيص
 
-مرسى مبني على [Smooth](https://github.com/fursonek/smooth) لـ [fursonek](https://github.com/fursonek)، ومعدّل عنه منذ ديسمبر 2026. قراءة البطاريات من [Wireless Battery](https://github.com/cngksy/wireless-battery) لـ [cngksy](https://github.com/cngksy)، المبني على [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor) لـ Ferloom وkrisgfx9 ([التفاصيل](crates/gear/README.md)). الطقس من [Open-Meteo](https://open-meteo.com) برخصة CC BY 4.0.
+مرسى مبني على [Smooth](https://github.com/fursonek/smooth) لـ [fursonek](https://github.com/fursonek)، ومعدّل عنه منذ ديسمبر 2026. هذي النسخة مبنية على نسخة [Abdullah-auluzaraui](https://github.com/Abdullah-auluzaraui/marsa). قراءة البطاريات من [Wireless Battery](https://github.com/cngksy/wireless-battery) لـ [cngksy](https://github.com/cngksy)، المبني على [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor) لـ Ferloom وkrisgfx9 ([التفاصيل](crates/gear/README.md)). الطقس من [Open-Meteo](https://open-meteo.com) برخصة CC BY 4.0.
 
 الترخيص [GPL-3.0](LICENSE)، والحزم `motion` و`shapes` و`compose` متاحة أيضًا برخصة MIT أو Apache-2.0. المشروع غير تابع لمايكروسوفت ولا لصاحب Smooth.
 
@@ -76,7 +76,7 @@ cargo build --release
 
 A replacement taskbar for Windows 11, built for Arabic and right-to-left, and it works in English too. Comes with its own Start, Alt+Tab and quick settings.
 
-**[Download](https://github.com/Abdullah-auluzaraui/marsa/releases/latest/download/Marsa-Setup.exe)** · [What's new](CHANGELOG.md)
+**[Download](https://github.com/YeahMah/marsa/releases/latest/download/Marsa-Setup.exe)** · [What's new](CHANGELOG.md)
 
 ## What's in it
 
@@ -90,9 +90,9 @@ A replacement taskbar for Windows 11, built for Arabic and right-to-left, and it
 
 ## Install
 
-Download [Marsa-Setup.exe](https://github.com/Abdullah-auluzaraui/marsa/releases/latest/download/Marsa-Setup.exe) and run it. It isn't signed, so if Windows complains, click *More info*, then *Run anyway*.
+Download [Marsa-Setup.exe](https://github.com/YeahMah/marsa/releases/latest/download/Marsa-Setup.exe) and run it. It isn't signed, so if Windows complains, click *More info*, then *Run anyway*.
 
-Only tested on Windows 11 build 26300. If something breaks, open an [issue](https://github.com/Abdullah-auluzaraui/marsa/issues).
+Only tested on Windows 11 build 26300. If something breaks, open an [issue](https://github.com/YeahMah/marsa/issues).
 
 ### Getting the Windows taskbar back
 
@@ -120,6 +120,6 @@ Before sending a change, see [CONTRIBUTING.md](CONTRIBUTING.md) and [DESIGN.md](
 
 ## Credits and licence
 
-Marsa is built on [Smooth](https://github.com/fursonek/smooth) by [fursonek](https://github.com/fursonek), and modified since December 2026. The battery readers come from [Wireless Battery](https://github.com/cngksy/wireless-battery) by [cngksy](https://github.com/cngksy), which builds on [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor) by Ferloom and krisgfx9 ([details](crates/gear/README.md)). Weather by [Open-Meteo](https://open-meteo.com), CC BY 4.0.
+Marsa is built on [Smooth](https://github.com/fursonek/smooth) by [fursonek](https://github.com/fursonek), and modified since December 2026. This version is based on the one by [Abdullah-auluzaraui](https://github.com/Abdullah-auluzaraui/marsa). The battery readers come from [Wireless Battery](https://github.com/cngksy/wireless-battery) by [cngksy](https://github.com/cngksy), which builds on [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor) by Ferloom and krisgfx9 ([details](crates/gear/README.md)). Weather by [Open-Meteo](https://open-meteo.com), CC BY 4.0.
 
 [GPL-3.0](LICENSE). The `motion`, `shapes` and `compose` crates are also available under MIT or Apache-2.0. Not affiliated with Microsoft or the author of Smooth.

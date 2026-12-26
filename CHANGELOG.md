@@ -3,6 +3,23 @@
 What is under a version here becomes the text of its release, and what the program shows before it updates. So it is written for
 those who use Marsa: what they will notice, in plain words. Up to 0.4.0 the program was Smooth.
 
+## 0.8.0
+
+### New
+
+- Alt+Tab has a button on each window that closes it.
+- The Windows key in a full-screen game opens Marsa's Start, and never the one of Windows as well.
+
+### Fixed
+
+- A screenshot flies into the pill once, not twice.
+- The card of a screenshot stays open while its right-click menu is.
+- The bar takes on the colours of a new wallpaper at once.
+
+### Changed
+
+- Downloads and updates come from this version's own page, github.com/YeahMah/marsa.
+
 ## 0.7.1
 
 ### Fixed
