@@ -3,6 +3,12 @@
 What is under a version here becomes the text of its release, and what the program shows before it updates. So it is written for
 those who use Marsa: what they will notice, in plain words. Up to 0.4.0 the program was Smooth.
 
+## 0.8.1
+
+### Fixed
+
+- A program that was updated shows its new icon in the search and on the bar by itself. Before, the old one stayed until Marsa was started again.
+
 ## 0.8.0
 
 ### New
